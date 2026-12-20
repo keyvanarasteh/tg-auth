@@ -1,7 +1,7 @@
 <p align="center">
   <img src="assets/cover.png" alt="@tgstack/tg-auth" width="100%" />
 </p>
-<!-- COVER_IMAGE_PROMPT: Minimalist modern dark tech banner (16:9, 1600x900) for @tgstack/tg-auth: sleek glowing cyan and electric blue cryptographic shield, HMAC key verification waves, and subtle Telegram paper-plane geometric silhouette on a deep obsidian #0B0F17 background, clean vector-inspired developer tool aesthetic, crisp typography space, no cluttered text -->
+<!-- COVER_IMAGE_PROMPT: Apple-style minimalist product hero cover (16:9, 1600x900) on a clean #F5F5F7 off-white background: centered bold tight-tracked SF Pro sans-serif title "@tgstack/tg-auth" in #1D1D1F with subtle #86868B subtitle "Zero-dependency Telegram auth for Workers and Bun", and below it a sleek minimalist vector shield and cryptographic key icon in #0071E3 Apple blue and crisp #D2D2D7 hairlines, generous whitespace, ultra-clean vector aesthetic -->
 
 # @tgstack/tg-auth
 
